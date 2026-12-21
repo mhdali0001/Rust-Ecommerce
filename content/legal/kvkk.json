@@ -1,0 +1,99 @@
+{
+  "title": "AROMENZA Web Sitesi — Kişisel Verilerin Korunması Kanunu (KVKK) Madde 10 Kapsamında Aydınlatma Metni",
+  "updatedLabel": "Son güncelleme",
+  "updated": "2 Aralık 2026",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "1. Veri sorumlusu"
+    },
+    {
+      "type": "paragraph",
+      "inline": [
+        "İşbu web sitesini işleten veri sorumlusu: ABDULLAH JAMOUS (AROMENZA markası altında şahıs işletmesi).",
+        {
+          "br": true
+        },
+        "KEP: ",
+        {
+          "a": "abdullah.jamous@hs01.kep.tr",
+          "href": "mailto:abdullah.jamous@hs01.kep.tr"
+        },
+        " — E-posta: ",
+        {
+          "a": "info@aromenza.com",
+          "href": "mailto:info@aromenza.com"
+        },
+        " — WhatsApp: +90 554 011 71 33."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "2. İşlenen kişisel veriler ve amaçlar"
+    },
+    {
+      "type": "list",
+      "items": [
+        [
+          "Sunucu kayıtları (IP adresi, tarayıcı türü, erişim zamanı): sitenin güvenli ve kesintisiz çalışması, teknik hataların giderilmesi."
+        ],
+        [
+          "Çerezsiz ve anonim ziyaret istatistikleri (Umami; çerez kullanmaz ve tarayıcınızdaki “Do Not Track” ayarına saygı gösterir): sitenin kullanımını toplu olarak anlamak ve geliştirmek; kişiyi tanımlamaz."
+        ],
+        [
+          "Bize kendiniz yazarsanız (WhatsApp veya e-posta): adınız, iletişim bilgileriniz ve mesajınız; talebinize yanıt vermek için."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "3. Hukuki sebep"
+    },
+    {
+      "type": "paragraph",
+      "inline": [
+        "KVKK m. 5/2-f (veri sorumlusunun meşru menfaati) ve iletişim kurmanız halinde m. 5/2-c (sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması) ile talebinizin yerine getirilmesi."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "4. Aktarım"
+    },
+    {
+      "type": "paragraph",
+      "inline": [
+        "Verileriniz, barındırma hizmeti sağlayıcımız Hostinger (sunucu konumu: Birleşik Krallık) ve ziyaret istatistikleri hizmeti Umami (Avrupa Birliği bölgesi) ile teknik zorunluluk kapsamında paylaşılabilir. Yasal yükümlülükler dışında üçüncü kişilere satılmaz veya pazarlama amacıyla verilmez. Mağaza bağlantılarına (Trendyol, Hepsiburada, n11, Pazarama, Shopier) tıkladığınızda ilgili platformun kendi politikaları geçerlidir."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "5. Toplama yöntemi"
+    },
+    {
+      "type": "paragraph",
+      "inline": [
+        "Siteyi ziyaret etmeniz ve bizimle iletişime geçmeniz yoluyla, otomatik ve (iletişimde) otomatik olmayan yöntemlerle."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "6. Haklarınız (KVKK m. 11)"
+    },
+    {
+      "type": "paragraph",
+      "inline": [
+        "Verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltme, silme/yok etme, aktarılan üçüncü kişileri öğrenme, itiraz etme ve zarar halinde tazminat talep etme haklarına sahipsiniz."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "7. Başvuru"
+    },
+    {
+      "type": "paragraph",
+      "inline": [
+        "Taleplerinizi yukarıdaki KEP veya e-posta adresine yazılı olarak iletebilirsiniz. Başvurular en geç 30 gün içinde sonuçlandırılır."
+      ]
+    }
+  ]
+}

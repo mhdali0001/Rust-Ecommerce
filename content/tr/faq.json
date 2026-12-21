@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "title": "Sıkça sorulan sorular · AROMENZA",
+    "description": "Ürünler, sipariş ve kargo, değişim ve iade, toptan satış ve randevu hakkında sık sorulan sorular ve cevapları."
+  },
+  "header": {
+    "eyebrow": "SSS",
+    "heading": "Sıkça sorulan sorular",
+    "lead": "Aradığınız cevabı bulamazsanız WhatsApp'tan bize yazabilirsiniz.",
+    "groupsLabel": "Soru grupları"
+  },
+  "groups": [
+    {
+      "title": "Ürünler",
+      "items": [
+        {
+          "q": "Hangi ürünleri sunuyorsunuz?",
+          "a": "Oud, misk, gül ve amber kokuları, çubuklu oda kokuları, araç kokuları ve misvak. Tüm ürünleri kataloglarımızda görebilirsiniz."
+        },
+        {
+          "q": "Fiyat ve boyut bilgilerini nerede bulabilirim?",
+          "a": "Fiyat ve boyut bilgileri mağazalarımızdaki ürün sayfalarında yer alır. Dilerseniz WhatsApp üzerinden de sorabilirsiniz."
+        },
+        {
+          "q": "Hangi kokuyu seçeceğime nasıl karar verebilirim?",
+          "a": "Kataloglarımıza göz atabilir, karar vermek için WhatsApp'tan da bize yazabilirsiniz."
+        },
+        {
+          "q": "Ürünleriniz alkol içeriyor mu?",
+          "a": "Esans yağlarımız alkol içermez. Oda kokularımız, araç kokularımız ve parfümlerimiz ise alkol içerir."
+        },
+        {
+          "q": "AROMENZA tescilli bir marka mı?",
+          "a": "Evet. AROMENZA, TÜRKPATENT tescilli bir markadır (Tescil no 2025 129918)."
+        }
+      ]
+    },
+    {
+      "title": "Sipariş ve kargo",
+      "items": [
+        {
+          "q": "Nereden sipariş verebilirim?",
+          "a": "Trendyol, Hepsiburada, Amazon, n11, Pazarama ve Shopier'deki mağazalarımızdan veya WhatsApp üzerinden sipariş verebilirsiniz."
+        },
+        {
+          "q": "Siparişim ne zaman kargoya verilir?",
+          "a": "Siparişiniz en geç bir iş gününde kargoya verilir."
+        },
+        {
+          "q": "Siparişimle birlikte hediye geliyor mu?",
+          "a": "Evet. Her siparişinize küçük bir hediye ekliyoruz."
+        },
+        {
+          "q": "Kargo ücretli mi?",
+          "a": "Kargo koşulları, siparişi verdiğiniz platformun ürün sayfasında yer alır."
+        },
+        {
+          "q": "Siparişimi nasıl takip edebilirim?",
+          "a": "Siparişinizi, satın aldığınız platform üzerinden takip edebilirsiniz."
+        }
+      ]
+    },
+    {
+      "title": "Değişim ve iade",
+      "items": [
+        {
+          "q": "Ürün hasarlı veya yanlış geldi. Ne yapmalıyım?",
+          "a": "Hasarlı veya yanlış gelen ürünü değiştiriyor ya da iadesini kabul ediyoruz. Bunun için siparişi verdiğiniz platform üzerinden veya WhatsApp'tan bize ulaşın."
+        },
+        {
+          "q": "İade kargo ücretini kim öder?",
+          "a": "İade kargo ücreti bize aittir."
+        },
+        {
+          "q": "Beğenmediğim ürünü iade edebilir miyim?",
+          "a": "Evet. Açılmamış ürünü, teslim aldığınız tarihten itibaren 14 gün içinde iade edebilirsiniz."
+        }
+      ]
+    },
+    {
+      "title": "Toptan satış ve randevu",
+      "items": [
+        {
+          "q": "Toptan satış yapıyor musunuz?",
+          "a": "Evet. Toptan alıcılar randevu formunu doldurabilir veya WhatsApp'tan bize yazabilir."
+        },
+        {
+          "q": "Sizi ziyaret edebilir miyim?",
+          "a": "Toptan alıcıları yalnızca randevuyla ağırlıyoruz."
+        },
+        {
+          "q": "Toptan siparişte alt sınır nedir?",
+          "a": "Toptan siparişlerde alt sınır 30.000 TL'dir."
+        },
+        {
+          "q": "Randevu talebime ne zaman dönüş yapılır?",
+          "a": "Taleplerinize genellikle bir saat içinde dönüş yapıyoruz."
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Sorunuz mu var? WhatsApp'tan bize yazın.",
+    "whatsapp": "WhatsApp'tan Yazın",
+    "contact": "İletişim"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "title": "Shop · AROMENZA",
+    "description": "Perfumes, gifts and home fragrances from AROMENZA with current prices. Pick what you like and send the whole order in one WhatsApp message."
+  },
+  "seo": {
+    "categoryTitle": "{category} · AROMENZA Shop",
+    "categoryDescription": "{category} in the AROMENZA shop with current prices: {products}. Order by WhatsApp message.",
+    "itemTitle": "{name} · AROMENZA",
+    "itemDescription": "{name} {price} from the AROMENZA shop. {text}"
+  },
+  "header": {
+    "eyebrow": "Shop",
+    "heading": "Perfumes and gifts, delivered to the door",
+    "lead": "Add what you like to the cart, then send the whole order in one WhatsApp message. We confirm stock and delivery with you before anything ships."
+  },
+  "closed": {
+    "heading": "The shop is closed for now",
+    "text": "We will be back soon. For questions, write to us on WhatsApp."
+  },
+  "empty": {
+    "heading": "Coming soon",
+    "text": "We are preparing a new selection of perfumes and gifts."
+  },
+  "filters": {
+    "label": "Filter products",
+    "categories": "Categories",
+    "all": "All",
+    "search": "Search for a perfume or gift",
+    "occasion": "Occasion",
+    "allOccasions": "All occasions",
+    "sort": "Sort by",
+    "sortDefault": "Suggested",
+    "sortUp": "Price: low to high",
+    "sortDown": "Price: high to low",
+    "none": "Nothing matches your search.",
+    "reset": "Show all products",
+    "count": {
+      "one": "{n} product",
+      "other": "{n} products"
+    }
+  },
+  "occasions": {
+    "عيد ميلاد": "Birthday",
+    "عيد الأم": "Mother's Day",
+    "تخرج": "Graduation",
+    "زواج وخطوبة": "Wedding and engagement",
+    "نجاح": "Exam success"
+  },
+  "status": {
+    "popular": "Most popular",
+    "ok": "In stock",
+    "low": "Few left",
+    "out": "Out of stock"
+  },
+  "item": {
+    "askPrice": "Ask for the price",
+    "add": "Add to cart",
+    "order": "Order on WhatsApp",
+    "askStock": "Ask when it is back",
+    "orderHint": "Opens a ready message with the product name and link.",
+    "share": "Share",
+    "copied": "Product link copied",
+    "brand": "Brand",
+    "occasions": "A good gift for",
+    "photos": "Product photos",
+    "photo": "Photo {n}",
+    "description": "Description",
+    "terms": "Delivery and returns",
+    "days": "Delivery within {min}–{max} days.",
+    "sameDay": "Delivery within {max} days or less.",
+    "fee": "Delivery costs {fee}.",
+    "feeRange": "Delivery costs {min} to {max}, depending on the area.",
+    "feeFree": "Delivery is free.",
+    "returns": "Returns and exchanges within {n} days of receipt, with the product in its original condition.",
+    "noReturns": "Products cannot be returned after receipt.",
+    "related": "You may also like"
+  },
+  "cart": {
+    "open": "Cart",
+    "title": "Your order",
+    "close": "Close cart",
+    "empty": "Your cart is empty.",
+    "more": "Increase quantity",
+    "less": "Decrease quantity",
+    "remove": "Remove",
+    "total": "Total",
+    "plusAsk": "Plus products priced on request.",
+    "note": "Note (optional)",
+    "notePlaceholder": "For example: gift wrapping, or your address",
+    "send": "Send the order on WhatsApp",
+    "clear": "Empty cart",
+    "cleared": "Cart emptied",
+    "added": "Added to cart",
+    "kept": "The cart stays on this device until you empty it."
+  },
+  "message": {
+    "order": "Hello AROMENZA, I would like to order:",
+    "ask": "Hello AROMENZA, is this product available?",
+    "askPrice": "price on request",
+    "total": "Total",
+    "plusAsk": "(+ products priced on request)",
+    "note": "Note"
+  },
+  "reviews": {
+    "heading": "Customer reviews",
+    "none": "This product has no reviews yet.",
+    "outOf": "{n} out of 5",
+    "distribution": "Rating breakdown",
+    "count": {
+      "one": "{n} review",
+      "other": "{n} reviews"
+    },
+    "form": "Review this product",
+    "rating": "Your rating",
+    "name": "Name",
+    "comment": "Your review (optional)",
+    "submit": "Send review",
+    "sending": "Sending…",
+    "hint": "Reviews appear after we check them. Name and text are shown as written.",
+    "done": "Thank you. Your review has arrived and will appear once we have checked it.",
+    "errors": {
+      "rating": "Choose the number of stars first.",
+      "name": "Enter a name with at least two letters.",
+      "links": "Reviews cannot contain links.",
+      "too_fast": "The form was sent too quickly. Wait a few seconds and send it again.",
+      "too_many": "Many reviews were sent from this connection today. Try again tomorrow.",
+      "already": "A review for this product already arrived from this connection today.",
+      "expired": "This page has expired. Reload it and send the review again.",
+      "general": "The review was not sent. Check your connection and try again."
+    }
+  }
+}

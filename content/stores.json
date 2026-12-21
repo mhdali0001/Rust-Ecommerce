@@ -1,0 +1,45 @@
+{
+  "utm": {
+    "source": "aromenza_site",
+    "medium": "referral",
+    "campaign": "website"
+  },
+  "stores": [
+    {
+      "id": "trendyol",
+      "name": "Trendyol",
+      "baseUrl": "https://www.trendyol.com/sr?mid=1104875&os=1"
+    },
+    {
+      "id": "hepsiburada",
+      "name": "Hepsiburada",
+      "baseUrl": "https://www.hepsiburada.com/magaza/aromenza"
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "baseUrl": "https://www.amazon.com.tr/AROMENZA-Oud-Buket-Premium-Harman%C4%B1/dp/B0FTHJ75S7",
+      "status": "soon"
+    },
+    {
+      "id": "n11",
+      "name": "n11",
+      "baseUrl": "https://www.n11.com/magaza/aromenza"
+    },
+    {
+      "id": "pazarama",
+      "name": "Pazarama",
+      "baseUrl": "https://www.pazarama.com/magaza/aromenza"
+    },
+    {
+      "id": "shopier",
+      "name": "Shopier",
+      "baseUrl": "https://www.shopier.com/aromenza"
+    },
+    {
+      "id": "ciceksepeti",
+      "name": "Çiçek Sepeti",
+      "status": "soon"
+    }
+  ]
+}

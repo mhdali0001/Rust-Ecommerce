@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "title": "AROMENZA · Oud, musk, rose and amber fragrances",
+    "description": "Browse AROMENZA's oud, musk, rose and amber fragrances in our catalogs, and buy with confidence from our stores."
+  },
+  "hero": {
+    "eyebrow": "Oud · Musk · Rose · Amber",
+    "title": "Oud, musk and carefully selected fragrances",
+    "text": "AROMENZA offers quiet luxury: understated, elegant and meticulous. We describe the fragrances we confidently recommend plainly and without exaggeration.",
+    "primary": "Browse the Catalogs",
+    "secondary": "Buy",
+    "imageAlt": "Bottle of İsfahan Oud perfume oil surrounded by pieces of oud wood"
+  },
+  "promises": {
+    "eyebrow": "Why AROMENZA?",
+    "title": "Our promises to you",
+    "items": [
+      {
+        "title": "A gift with every order",
+        "text": "We add a small gift to every order."
+      },
+      {
+        "title": "Shipped within 1 business day",
+        "text": "Your order is handed to the carrier within one business day at most."
+      },
+      {
+        "title": "Exchange and return",
+        "text": "We exchange a damaged or wrong item, or accept its return."
+      },
+      {
+        "title": "Registered trademark",
+        "text": "AROMENZA is a trademark registered with TÜRKPATENT."
+      }
+    ]
+  },
+  "families": {
+    "label": "Oud · Musk · Rose · Amber",
+    "open": "Open the catalog →",
+    "items": [
+      {
+        "name": "Oud"
+      },
+      {
+        "name": "Musk"
+      },
+      {
+        "name": "Rose"
+      },
+      {
+        "name": "Amber"
+      }
+    ]
+  },
+  "stats": {
+    "title": "By the numbers",
+    "items": [
+      {
+        "label": "years of experience"
+      },
+      {
+        "label": "orders in 2026"
+      },
+      {
+        "label": "Trendyol store rating (95 reviews)"
+      },
+      {
+        "label": "product rating (351 reviews)"
+      },
+      {
+        "label": "customer satisfaction"
+      },
+      {
+        "label": "sales channels"
+      }
+    ],
+    "note": "Figures as of December 2026."
+  },
+  "catalogs": {
+    "eyebrow": "Catalogs",
+    "title": "Four catalogs, one level of care",
+    "open": "Open the catalog →",
+    "all": "All catalogs →",
+    "soon": "Coming soon"
+  },
+  "story": {
+    "eyebrow": "Our Story",
+    "text": "We started small ten years ago. We grew step by step with our customers' trust, and today we meet you on 6 sales channels.",
+    "button": "Read Our Story"
+  },
+  "reviews": {
+    "eyebrow": "What Our Customers Say",
+    "title": "Real reviews from Trendyol",
+    "items": [
+      {
+        "text": "I bought almost all of them except a few oud fragrances. The products are good quality and great",
+        "source": "Trendyol customer · Marakuja Oud"
+      },
+      {
+        "text": "Thank you for the separate vacuum-sealed packs, and for how fresh and moist it was; thanks for the gift included as well",
+        "source": "Trendyol customer · Misvak"
+      },
+      {
+        "text": "You can buy with confidence: quality material, reliable seller. I also thank the seller for the gift",
+        "source": "Trendyol customer · Misvak"
+      }
+    ]
+  },
+  "stores": {
+    "eyebrow": "Where Can You Buy?",
+    "title": "Our Stores",
+    "text": "You can buy AROMENZA products with confidence from our stores below. You can also write to us on WhatsApp to place an order.",
+    "go": "Go to the store →"
+  },
+  "whatsapp": {
+    "title": "Have a question? Message us on WhatsApp.",
+    "button": "Message Us on WhatsApp"
+  },
+  "wholesale": {
+    "title": "Are you a wholesale buyer?",
+    "text": "We receive wholesale buyers by appointment only.",
+    "button": "Request an Appointment"
+  }
+}

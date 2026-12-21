@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "title": "Kullanım ve saklama · AROMENZA",
+    "description": "Esans yağları, çubuklu oda kokuları ve araç kokuları için kullanım adımları, saklama önerileri ve güvenlik bilgileri."
+  },
+  "header": {
+    "eyebrow": "Kullanım",
+    "heading": "Kokularınızı nasıl kullanırsınız?",
+    "text": "Esans yağları, çubuklu oda kokuları ve araç kokuları için kısa kullanım, saklama ve güvenlik bilgileri.",
+    "warning": "Bu bilgiler geneldir. Ürün etiketindeki talimat ve uyarılar her zaman önceliklidir."
+  },
+  "labels": {
+    "steps": "Kullanım adımları",
+    "storage": "Saklama",
+    "safety": "Güvenlik",
+    "imageSoon": "görseli yakında eklenecek",
+    "tip": "Kullanım notu"
+  },
+  "groups": [
+    {
+      "name": "Esans yağları",
+      "steps": [
+        "Şişeyi açın ve az miktarla başlayın.",
+        "Bileğinize veya boynunuza hafifçe sürün.",
+        "Kullandıktan sonra kapağı sıkıca kapatın."
+      ],
+      "storage": "Serin ve kuru bir yerde, doğrudan güneş ışığından uzak saklayın. Kapağı kapalı tutun.",
+      "safety": "Göz ile temasından kaçının. Tahriş olmuş cilde sürmeyin. Cildiniz hassassa önce küçük bir alanda deneyin. Yutmayın. Çocukların erişemeyeceği yerde saklayın.",
+      "tip": "Kokunun daha iyi yayılması için esansı nabız noktalarına (bilek içi, kulak arkası, boyun) sürmenizi öneririz.",
+      "photoAlt": "İsfahan Oud parfüm yağı şişesi, çevresinde oud ağacı parçaları"
+    },
+    {
+      "name": "Çubuklu oda kokuları",
+      "steps": [
+        "Şişenin kapağını açın.",
+        "Şişeyi düz ve sabit bir yüzeye koyun.",
+        "Çubukları şişeye yerleştirin.",
+        "Kokuyu tazelemek için çubukları ara sıra ters çevirin."
+      ],
+      "storage": "Doğrudan güneş ışığından ve ısı kaynaklarından uzak tutun.",
+      "safety": "Sıvı, mobilyaya ve boyalı yüzeylere zarar verebilir; dökülmemesine dikkat edin. Ateşten uzak tutun. Yutmayın ve göz ile temasından kaçının. Çocukların ve evcil hayvanların erişemeyeceği yerde tutun.",
+      "tip": "Başlangıçta şişeye 3 çubuk yerleştirin. Odada daha yoğun koku isterseniz, istediğiniz yoğunluğa ulaşana kadar çubuk ekleyin."
+    },
+    {
+      "name": "Araç kokuları",
+      "steps": [
+        "Ambalajı açın.",
+        "Ürünü, görüşünüzü engellemeyecek bir yere yerleştirin.",
+        "Kullanım için ürün etiketindeki talimatı izleyin."
+      ],
+      "storage": "Kullanana kadar ambalajında, serin bir yerde saklayın.",
+      "safety": "Ürünü yalnızca araç dururken takın veya yerini değiştirin. Ürün etiketindeki uyarıları okuyun. Yutmayın. Çocukların erişemeyeceği yerde tutun.",
+      "tip": "Ürünü ambalajından çıkardıktan sonra kapağını açın, şişenin tıpasını çıkarın, ardından kapağı tekrar kapatıp ürünü asın.",
+      "photoAlt": "AROMENZA araç kokusu"
+    },
+    {
+      "name": "Misvak",
+      "steps": [
+        "Misvağın ucundaki kabuğu yaklaşık 1 cm soyun.",
+        "Ucu hafifçe çiğneyin veya birkaç dakika suda bekletin; lifler açılıp fırça gibi olsun.",
+        "Dişlerinizi diş etinden dişin ucuna doğru nazik hareketlerle temizleyin.",
+        "Her kullanımdan sonra ucu suyla durulayın.",
+        "Lifler yıprandığında kullanılan kısmı kesin ve yeni bir uç soyun (yaklaşık 1–2 günde bir)."
+      ],
+      "storage": "Kullanmaya başlayana kadar vakumlu ambalajında saklayın. Açtıktan sonra kapağıyla ya da temiz ve kuru bir kutuda, ısı ve doğrudan güneş ışığından uzak saklayın. Ucu kuruduysa birkaç dakika suda bekletin.",
+      "safety": "Misvak kişiye özeldir.",
+      "photoAlt": "Ahşap masada paketlenmiş misvak"
+    }
+  ],
+  "cta": {
+    "text": "Sorunuz mu var? WhatsApp'tan bize yazın.",
+    "button": "WhatsApp'tan Yazın",
+    "faqLink": "Sıkça sorulan sorular"
+  }
+}

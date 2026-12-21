@@ -1,0 +1,616 @@
+/* The dashboard, in the AROMENZA identity: warm paper, hairlines, square corners, amber for "here".
+   Design tokens and fonts come from app.css. */
+
+:root {
+    --side: 248px;
+    --gap: var(--space-2);
+    /* The two locations keep one colour each on every page. */
+    --loc1: var(--misk);
+    --loc2: var(--amber);
+    /* Chart colours, checked for colour blindness and contrast on --ham-raised. */
+    --chart-context: #c9bfb1;
+    --chart-good: #007a99;
+    --chart-bad: #b8293f;
+}
+body {
+    font-family: var(--font-arabic);
+    font-size: 15px;
+    line-height: 1.6;
+}
+.num {
+    font-variant-numeric: tabular-nums;
+}
+.muted {
+    color: var(--ink-muted);
+}
+.grow {
+    flex: 1;
+    min-width: 0;
+}
+.nowrap {
+    white-space: nowrap;
+}
+small {
+    font-size: 13px;
+}
+button,
+input,
+select,
+textarea {
+    font: inherit;
+    letter-spacing: 0;
+}
+.i {
+    flex: none;
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* ---------- Buttons ---------- */
+.b {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0 16px;
+    border: 1px solid var(--line-strong);
+    border-radius: 0;
+    background: transparent;
+    color: var(--ink);
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.2;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+    transition:
+        background-color 0.15s ease,
+        color 0.15s ease,
+        border-color 0.15s ease;
+}
+.b:hover {
+    border-color: var(--ink);
+    background: var(--ink);
+    color: var(--ham);
+}
+.b.primary {
+    border-color: var(--ink);
+    background: var(--ink);
+    color: var(--ham);
+}
+.b.primary:hover {
+    border-color: var(--oud);
+    background: var(--oud);
+}
+.b.ghost {
+    border-color: transparent;
+    color: var(--ink-muted);
+}
+.b.ghost:hover {
+    background: var(--oud-soft);
+    color: var(--ink);
+}
+.b.danger {
+    border-color: var(--danger);
+    color: var(--danger);
+}
+.b.danger:hover {
+    background: var(--danger);
+    color: var(--paper);
+}
+.b.sm {
+    min-height: 36px;
+    padding: 0 12px;
+    font-size: 14px;
+}
+.b.icon {
+    width: 44px;
+    padding: 0;
+}
+.b.icon.sm {
+    width: 36px;
+}
+.b.block {
+    width: 100%;
+}
+.b:disabled {
+    border-color: var(--line);
+    background: transparent;
+    color: var(--line-strong);
+    cursor: not-allowed;
+}
+.b.primary:disabled {
+    background: var(--line);
+    color: var(--ink-muted);
+}
+.link {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--ink);
+    font-size: 14px;
+    text-decoration: underline;
+    text-decoration-color: var(--amber);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+    cursor: pointer;
+}
+
+/* ---------- Cards ---------- */
+.card {
+    border: 1px solid var(--line);
+    background: var(--ham-raised);
+}
+.pad {
+    padding: var(--space-3);
+}
+.stack {
+    display: grid;
+    align-content: start;
+    gap: var(--gap);
+    min-width: 0;
+}
+.two {
+    display: grid;
+    gap: var(--gap);
+}
+.narrow {
+    max-width: 760px;
+}
+.card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 16px;
+    min-height: 60px;
+    padding: 8px var(--space-3);
+    border-bottom: 1px solid var(--line);
+}
+.card-head h2,
+.h2 {
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: 600;
+}
+.h2 {
+    margin: 0 0 var(--space-2);
+}
+.h2:not(:first-child) {
+    margin-top: var(--space-4);
+    padding-top: var(--space-3);
+    border-top: 1px solid var(--line);
+}
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+}
+.between {
+    justify-content: space-between;
+}
+.note {
+    display: flex;
+    gap: 12px;
+    padding: 12px 16px;
+    border-inline-start: 3px solid var(--amber);
+    background: var(--amber-soft);
+    color: var(--ink);
+    font-size: 14px;
+}
+.note .i {
+    margin-top: 2px;
+    color: var(--amber-text);
+}
+.note b,
+.note small {
+    display: block;
+}
+
+/* ---------- Figures ---------- */
+.figures {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    border-block-start: 1px solid var(--line);
+    border-inline-start: 1px solid var(--line);
+}
+.figure {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+    padding: 14px 16px;
+    border-block-end: 1px solid var(--line);
+    border-inline-end: 1px solid var(--line);
+    background: var(--ham-raised);
+    color: var(--ink);
+    text-decoration: none;
+}
+a.figure:hover {
+    background: var(--paper);
+    color: var(--ink);
+}
+.figure > span {
+    color: var(--ink-muted);
+    font-size: 14px;
+}
+.figure > b {
+    font-size: clamp(18px, 2.2vw, 24px);
+    font-weight: 600;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+.figure > small {
+    color: var(--ink-muted);
+}
+.figure.warn {
+    box-shadow: inset 3px 0 0 var(--amber);
+}
+[dir='rtl'] .figure.warn {
+    box-shadow: inset -3px 0 0 var(--amber);
+}
+
+/* ---------- Tables ---------- */
+.table-wrap {
+    overflow-x: auto;
+}
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+.table th {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--line-strong);
+    color: var(--ink-muted);
+    font-size: 13px;
+    font-weight: 500;
+    text-align: start;
+    white-space: nowrap;
+}
+.table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: middle;
+}
+.table tbody tr:last-child td {
+    border-bottom: 0;
+}
+.table tbody tr:hover {
+    background: var(--paper);
+}
+.table th:first-child,
+.table td:first-child {
+    padding-inline-start: var(--space-3);
+}
+.table th:last-child,
+.table td:last-child {
+    padding-inline-end: var(--space-3);
+}
+.table tfoot td {
+    border-top: 1px solid var(--line-strong);
+    font-weight: 600;
+}
+.table .e {
+    text-align: end;
+}
+.table .c {
+    text-align: center;
+}
+.table tr.off {
+    color: var(--ink-muted);
+}
+.table tr.off b {
+    font-weight: 400;
+}
+.name {
+    color: var(--ink);
+    font-weight: 500;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+a.name:hover {
+    text-decoration: underline;
+    text-decoration-color: var(--amber);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 5px;
+}
+.table small,
+.list small {
+    display: block;
+    color: var(--ink-muted);
+}
+.list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.list > li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px var(--space-3);
+}
+.list > li + li {
+    border-top: 1px solid var(--line);
+}
+
+/* ---------- Labels ---------- */
+.tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 2px 10px;
+    background: var(--oud-soft);
+    color: var(--oud);
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.7;
+    white-space: nowrap;
+}
+.tag.ok {
+    background: #dbe7ea;
+    color: var(--success);
+}
+.tag.low,
+.tag.warn {
+    background: var(--amber-soft);
+    color: var(--amber-text);
+}
+.tag.out,
+.tag.bad {
+    background: var(--gul-soft);
+    color: var(--danger);
+}
+.tag.run {
+    background: var(--misk-soft);
+    color: var(--misk);
+}
+.tag.off {
+    background: transparent;
+    color: var(--ink-muted);
+    box-shadow: inset 0 0 0 1px var(--line);
+}
+.dot {
+    display: inline-block;
+    flex: none;
+    width: 10px;
+    height: 10px;
+    background: var(--loc1);
+}
+.dot.l2 {
+    background: var(--loc2);
+}
+.good {
+    color: var(--success);
+}
+.bad-text {
+    color: var(--danger);
+}
+
+/* ---------- Forms ---------- */
+.f {
+    display: grid;
+    align-content: start;
+    gap: 6px;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+.f > label,
+.f > .label,
+.f > legend {
+    padding: 0;
+    font-size: 14px;
+    font-weight: 500;
+}
+.f small {
+    color: var(--ink-muted);
+    line-height: 1.6;
+}
+.f small.bad-text {
+    color: var(--danger);
+}
+.fields {
+    display: grid;
+    gap: var(--space-2);
+}
+.in {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: 8px 12px;
+    border: 1px solid var(--line-strong);
+    border-radius: 0;
+    background: var(--paper);
+    color: var(--ink);
+    /* 16px keeps iPhones from zooming in. */
+    font-size: 16px;
+}
+textarea.in {
+    resize: vertical;
+}
+.in[readonly] {
+    background: var(--ham);
+    color: var(--ink-muted);
+}
+.in::placeholder {
+    color: var(--line-strong);
+}
+.in:focus-visible,
+.b:focus-visible,
+.link:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+}
+.in-row {
+    display: flex;
+    gap: 8px;
+}
+.in-row .in {
+    flex: 1;
+}
+.check {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    cursor: pointer;
+}
+.check input {
+    flex: none;
+    width: 20px;
+    height: 20px;
+    margin: 2px 0 0;
+    accent-color: var(--oud);
+}
+.seg {
+    display: flex;
+    border: 1px solid var(--line-strong);
+}
+.seg label {
+    position: relative;
+    flex: 1;
+    cursor: pointer;
+}
+.seg label + label {
+    border-inline-start: 1px solid var(--line-strong);
+}
+.seg input {
+    position: absolute;
+    opacity: 0;
+}
+.seg span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 42px;
+    padding: 0 10px;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+}
+.seg input:checked + span {
+    background: var(--ink);
+    color: var(--ham);
+}
+.seg input:focus-visible + span {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+}
+.form-foot {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: var(--space-3);
+    padding-top: var(--space-3);
+    border-top: 1px solid var(--line);
+}
+details.more > summary {
+    padding-block: 8px;
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* ---------- Dialogs ---------- */
+dialog.dlg {
+    width: min(560px, calc(100vw - 24px));
+    max-height: calc(100dvh - 24px);
+    padding: 0;
+    border: 1px solid var(--ink);
+    border-radius: 0;
+    background: var(--ham);
+    color: var(--ink);
+}
+dialog.dlg::backdrop {
+    background: rgba(30, 30, 30, 0.55);
+}
+.dlg-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 8px 8px 24px;
+    border-bottom: 1px solid var(--line);
+}
+[dir='rtl'] .dlg-head {
+    padding: 8px 24px 8px 8px;
+}
+.dlg-head h2 {
+    font-size: 18px;
+    font-weight: 600;
+}
+.dlg-body {
+    display: grid;
+    gap: var(--space-2);
+    padding: var(--space-3);
+}
+.dlg-foot {
+    display: flex;
+    gap: 8px;
+    padding: var(--space-2) var(--space-3) calc(var(--space-2) + env(safe-area-inset-bottom, 0px));
+    border-top: 1px solid var(--line);
+    background: var(--ham-raised);
+}
+.dlg-foot .primary {
+    flex: 1;
+}
+
+/* ---------- Small screens show less, never smaller ---------- */
+.wide {
+    display: none;
+}
+@media (min-width: 640px) {
+    .fields.cols {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .fields.cols > .full {
+        grid-column: 1 / -1;
+    }
+}
+@media (min-width: 900px) {
+    :root {
+        --gap: var(--space-3);
+    }
+    .figures {
+        grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    }
+    .two {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+    }
+    .two.form {
+        grid-template-columns: minmax(0, 1.5fr) minmax(300px, 1fr);
+    }
+    td.wide,
+    th.wide {
+        display: table-cell;
+    }
+    span.wide {
+        display: inline;
+    }
+}
+@media print {
+    @page {
+        margin: 12mm;
+    }
+    body {
+        background: #fff;
+    }
+    .no-print {
+        display: none !important;
+    }
+    .card {
+        break-inside: avoid;
+    }
+}

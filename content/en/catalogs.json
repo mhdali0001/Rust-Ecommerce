@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "Catalogs · AROMENZA",
+    "description": "Browse AROMENZA's four catalogs page by page on the site or download them as PDF: Oud & Amber, Musk & Rose, Home & Car, Miswak."
+  },
+  "header": {
+    "eyebrow": "Catalogs",
+    "heading": "Browse our collection page by page",
+    "text": "We have gathered our products in four catalogs. You can open a catalog on the site or download it as a PDF. You can order the products you like from our stores or via WhatsApp."
+  },
+  "items": {
+    "oudAmber": {
+      "family": "Oud · Amber",
+      "descriptor": "",
+      "text": "İsfahan, Kamboçya, Hindi and Marakuja oud varieties, Amber Nomad and amber fragrances."
+    },
+    "miskGul": {
+      "family": "Musk · Rose",
+      "descriptor": "",
+      "text": "Floral, sweet, fruity and oriental musk varieties."
+    },
+    "evArac": {
+      "family": "Home · Car",
+      "descriptor": "",
+      "text": "Reed diffusers for the home and car fragrances."
+    },
+    "misvak": {
+      "family": "Miswak",
+      "descriptor": "",
+      "text": "Traditional miswak. You can see the product details in our stores."
+    }
+  },
+  "buttons": {
+    "view": "View Catalog",
+    "download": "Download PDF",
+    "order": "Order on WhatsApp"
+  },
+  "coverAlt": "Cover of the {name} catalog",
+  "comingSoonTag": "Coming soon",
+  "comingSoon": "This catalog will be added soon.",
+  "fallbackNote": "",
+  "viewer": {
+    "prev": "Previous page",
+    "next": "Next page",
+    "close": "Close",
+    "page": "Page {n} / {total}",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out"
+  },
+  "stores": {
+    "title": "Our Stores",
+    "go": "Go to the store →"
+  },
+  "wholesale": {
+    "title": "Book an appointment for wholesale orders.",
+    "text": "We receive wholesale buyers by appointment only.",
+    "button": "Request an Appointment"
+  }
+}

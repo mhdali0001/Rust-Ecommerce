@@ -1,0 +1,80 @@
+{
+  "lang": {
+    "label": "Language"
+  },
+  "skip": "Skip to content",
+  "newTab": "(opens in a new tab)",
+  "nav": {
+    "label": "Main menu",
+    "shop": "Shop",
+    "catalogs": "Catalogs",
+    "story": "Our Story",
+    "usage": "Usage",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "header": {
+    "homeLink": "AROMENZA home",
+    "buy": "Buy",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "menuLabel": "Mobile menu"
+  },
+  "whatsapp": {
+    "floatLabel": "Message us on WhatsApp",
+    "button": "Message us on WhatsApp",
+    "message": "Hello, I would like to get information about AROMENZA."
+  },
+  "footer": {
+    "label": "Site footer",
+    "catalogs": "Catalogs",
+    "stores": "Official stores",
+    "company": "AROMENZA",
+    "legalNav": "Legal links",
+    "language": "Language"
+  },
+  "catalogs": {
+    "oudAmber": "Oud & Amber",
+    "miskGul": "Musk & Rose",
+    "evArac": "Home & Car",
+    "misvak": "Miswak"
+  },
+  "pages": {
+    "home": "AROMENZA",
+    "shop": "Shop",
+    "catalogs": "Catalogs",
+    "story": "Our Story",
+    "usage": "How to Use",
+    "faq": "Frequently Asked Questions",
+    "contact": "Contact",
+    "kvkk": "KVKK Privacy Notice",
+    "privacy": "Privacy Policy",
+    "cookies": "Cookie Policy"
+  },
+  "legal": {
+    "turkishOnly": "This document is published in Turkish only.",
+    "meta": {
+      "kvkk": {
+        "title": "KVKK Privacy Notice · AROMENZA",
+        "description": "AROMENZA web sitesi için KVKK Madde 10 kapsamında aydınlatma metni."
+      },
+      "privacy": {
+        "title": "Privacy Policy · AROMENZA",
+        "description": "AROMENZA web sitesinin gizlilik politikası: verilerin kullanımı, çerezler ve haklarınız."
+      },
+      "cookies": {
+        "title": "Cookie Policy · AROMENZA",
+        "description": "AROMENZA web sitesinin çerez politikası: reklam ölçümü çerezleri yalnızca açık rızanızla kullanılır."
+      }
+    }
+  },
+  "stores": {
+    "soon": "Coming soon",
+    "whatsapp": "Order on WhatsApp",
+    "whatsappGo": "Send a message →"
+  },
+  "badges": {
+    "alcoholFree": "Alcohol-free"
+  },
+  "carPhotoAlt": "AROMENZA car fragrance"
+}

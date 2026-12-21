@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "title": "İletişim · AROMENZA",
+    "description": "AROMENZA'ya WhatsApp veya e-postayla ulaşın, toptan randevu isteyin. Resmi bilgilerimiz ve adresimiz bu sayfada."
+  },
+  "intro": {
+    "eyebrow": "İletişim",
+    "heading": "Size nasıl yardımcı olabiliriz?",
+    "text": "Sorularınız için WhatsApp'tan veya e-postayla bize yazabilirsiniz. Mesajlarınıza genellikle bir saat içinde dönüş yapıyoruz.",
+    "reply": "Genellikle 1 saat içinde"
+  },
+  "cards": {
+    "whatsapp": "WhatsApp",
+    "email": "E-posta",
+    "instagram": "Instagram",
+    "instagramHandle": "@aromenza",
+    "address": "Adres",
+    "sales": "Toptan satış",
+    "hr": "İş başvurusu",
+    "city": "İstanbul, Türkiye"
+  },
+  "message": {
+    "title": "Bize yazın",
+    "fields": {
+      "name": "Ad soyad",
+      "contact": "E-posta veya telefon",
+      "subject": "Konu",
+      "body": "Mesajınız"
+    },
+    "subjects": [
+      "Soru",
+      "Sipariş",
+      "İş birliği",
+      "Diğer"
+    ],
+    "submit": "Gönderin",
+    "sending": "Gönderiliyor…",
+    "success": "Mesajınız bize ulaştı. Teşekkür ederiz, genellikle bir saat içinde dönüş yapıyoruz."
+  },
+  "appointment": {
+    "title": "Toptan randevu",
+    "text": "Toptan alıcıları yalnızca randevuyla ağırlıyoruz.",
+    "fields": {
+      "name": "Ad soyad",
+      "company": "Firma veya mağaza adı",
+      "city": "Şehir",
+      "phone": "Telefon",
+      "when": "Tercih ettiğiniz tarih ve saat",
+      "catalogs": "İlgilendiğiniz kataloglar",
+      "note": "Notunuz (isteğe bağlı)"
+    },
+    "submit": "Randevu İsteyin",
+    "whatsapp": "WhatsApp ile Randevu",
+    "whatsappMessage": "Merhaba, toptan alım için randevu almak istiyorum.",
+    "success": "Randevu talebiniz bize ulaştı. Uygun zamanı onaylamak için sizinle iletişime geçeceğiz."
+  },
+  "consent": {
+    "before": "",
+    "linkText": "KVKK Aydınlatma Metni",
+    "after": "'ni okudum, onaylıyorum."
+  },
+  "validation": {
+    "required": "Zorunlu alan",
+    "general": "Mesajınız gönderilemedi. Lütfen tekrar deneyin ya da WhatsApp'tan bize yazın.",
+    "name": "Lütfen adınızı ve soyadınızı yazın.",
+    "contact": "Lütfen geçerli bir e-posta adresi veya telefon numarası yazın.",
+    "phone": "Lütfen geçerli bir telefon numarası yazın.",
+    "message": "Lütfen mesajınızı yazın.",
+    "appointment": "Lütfen tercih ettiğiniz tarih ve saati seçin.",
+    "consent": "Devam etmek için KVKK Aydınlatma Metni'ni onaylayın.",
+    "spam": "Gönderiminiz doğrulanamadı. Lütfen sayfayı yenileyip tekrar deneyin.",
+    "disabled": "Form henüz etkin değil. Lütfen WhatsApp üzerinden veya info@aromenza.com adresinden bize ulaşın."
+  },
+  "official": {
+    "eyebrow": "Resmi Bilgiler",
+    "title": "Kayıtlı ve tescilli bir marka",
+    "text": "Şeffaflık bizim için önemli. Bilgilerimizi açıkça paylaşıyoruz.",
+    "labels": {
+      "title": "Unvan",
+      "tax": "Vergi dairesi",
+      "address": "Adres",
+      "kep": "KEP adresi",
+      "chamber": "Meslek odası",
+      "trademark": "Marka tescili"
+    },
+    "trademarkLine": "TÜRKPATENT · Tescil no 2025 129918 · Sınıf: 03, 35"
+  },
+  "promises": {
+    "eyebrow": "Neden AROMENZA?",
+    "title": "Size verdiğimiz sözler",
+    "items": [
+      {
+        "title": "Her siparişte hediye",
+        "text": "Her siparişinize küçük bir hediye ekliyoruz."
+      },
+      {
+        "title": "1 iş gününde kargo",
+        "text": "Siparişiniz en geç bir iş gününde kargoya verilir."
+      },
+      {
+        "title": "Değişim ve iade",
+        "text": "Hasarlı veya yanlış gelen ürünü değiştiriyor ya da iadesini kabul ediyoruz."
+      },
+      {
+        "title": "Tescilli marka",
+        "text": "AROMENZA, TÜRKPATENT tescilli bir markadır."
+      }
+    ]
+  },
+  "serviceAreas": {
+    "label": "Hizmet bölgeleri",
+    "countries": {
+      "tr": "Türkiye",
+      "az": "Azerbaycan",
+      "ru": "Rusya",
+      "sa": "Suudi Arabistan",
+      "ae": "Birleşik Arap Emirlikleri",
+      "qa": "Katar",
+      "kw": "Kuveyt",
+      "bh": "Bahreyn",
+      "om": "Umman",
+      "jo": "Ürdün"
+    }
+  }
+}

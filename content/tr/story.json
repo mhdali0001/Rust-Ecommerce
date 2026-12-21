@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "title": "Hikâyemiz · AROMENZA",
+    "description": "On yıl önce küçük başlayan AROMENZA'nın hikâyesi, değerleri ve yolculuğu. TÜRKPATENT tescilli bir koku markası.",
+    "ogImage": "/og-oud.jpg"
+  },
+  "cover": {
+    "eyebrow": "Hikâyemiz",
+    "heading": "On yıl önce küçük başladık.",
+    "text": "AROMENZA sakin bir lüks sunar: gösterişsiz, şık ve özenli."
+  },
+  "how": {
+    "title": "Nasıl başladık?",
+    "paragraphs": [
+      "AROMENZA'nın hikâyesi on yıl önce küçük bir başlangıçla başladı.",
+      "Yıllar içinde, müşterilerimizin güveniyle adım adım büyüdük. Teknoloji geliştikçe biz de yenilendik ve mağazalarımızı Trendyol, Hepsiburada, n11, Pazarama ve Shopier'de açtık; siparişleri WhatsApp'tan da alıyoruz.",
+      "2026'da 6.000'den fazla siparişi geride bıraktık. Her siparişinize küçük bir hediye ekliyor, kokularımızı abartıya kaçmadan anlatıyoruz."
+    ]
+  },
+  "values": {
+    "title": "Değerlerimiz",
+    "items": [
+      {
+        "title": "Gösterişsiz",
+        "text": "Kokularımızı abartıya kaçmadan ve net bir dille anlatırız."
+      },
+      {
+        "title": "Özenli",
+        "text": "Her siparişinize küçük bir hediye ekliyoruz."
+      },
+      {
+        "title": "Şeffaf",
+        "text": "Bilgilerimizi açıkça paylaşıyoruz. AROMENZA, TÜRKPATENT tescilli bir markadır."
+      }
+    ]
+  },
+  "journey": {
+    "title": "Yolculuğumuz",
+    "items": [
+      {
+        "when": "10 yıl önce",
+        "text": "Küçük bir başlangıç."
+      },
+      {
+        "when": "Yıllar içinde",
+        "text": "Müşterilerimizin güveniyle adım adım büyüdük."
+      },
+      {
+        "when": "2025",
+        "text": "AROMENZA markası TÜRKPATENT'te tescil edildi."
+      },
+      {
+        "when": "Bugün",
+        "text": "6 satış kanalı ve 2026'da 6.000+ sipariş."
+      }
+    ]
+  },
+  "photos": [
+    {
+      "alt": "İsfahan Oud parfüm yağı şişesi, çevresinde oud ağacı parçaları"
+    },
+    {
+      "alt": "Marakuja Oud parfüm yağı şişesi, yanında tutku meyvesi ve safran çiçeği"
+    },
+    {
+      "alt": "Ahşap masada paketlenmiş misvak"
+    }
+  ],
+  "trademark": {
+    "label": "Marka tescili",
+    "line": "TÜRKPATENT · Tescil no 2025 129918 · Sınıf: 03, 35"
+  },
+  "cta": {
+    "text": "Kokularımızı kataloglarda keşfedin.",
+    "button": "Katalogları İnceleyin"
+  }
+}

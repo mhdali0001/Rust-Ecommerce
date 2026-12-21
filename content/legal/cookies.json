@@ -1,0 +1,87 @@
+{
+  "title": "AROMENZA Web Sitesi — Çerez Politikası",
+  "updatedLabel": "Son güncelleme",
+  "updated": "2 Aralık 2026",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "1. Çerez nedir?"
+    },
+    {
+      "type": "paragraph",
+      "inline": [
+        "Çerezler, ziyaret ettiğiniz sitelerin cihazınıza kaydettiği küçük metin dosyalarıdır."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "2. Sitemizde kullanım durumu"
+    },
+    {
+      "type": "paragraph",
+      "inline": [
+        "Sitenin çalışması için zorunlu çerez kullanılmaz ve sitemiz cihazınıza çerez yerleştirmez. Reklam veya siteler arası izleme amaçlı hiçbir araç kullanılmaz. Yazı tipleri sitemizin kendi sunucusundan yüklenir; üçüncü taraf font servisine istek gönderilmez."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "3. Ziyaret istatistikleri"
+    },
+    {
+      "type": "paragraph",
+      "inline": [
+        "Siteyi toplu olarak anlamak için çerez kullanmayan, kişiyi tanımlamayan bir istatistik aracı kullanılır: Umami. Bu araç cihazınıza çerez yerleştirmez ve siteler arası takip yapmaz. Tarayıcınızda “Do Not Track” ayarı açıksa bu araç ölçüm yapmaz."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "4. Çerezler ve benzeri depolama"
+    },
+    {
+      "type": "paragraph",
+      "inline": [
+        "Sitemiz çerez yerleştirmediği için bir çerez tablosu bulunmaz. Açılış animasyonunun aynı oturumda tekrar oynamaması için tarayıcınızın oturum depolamasında (sessionStorage) “aromenza-splash-shown” adlı bir işaret tutulur. Bu işaret çerez değildir, kişisel veri içermez, sunucuya gönderilmez ve sekmeyi kapattığınızda silinir."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "5. Dış bağlantılar"
+    },
+    {
+      "type": "paragraph",
+      "inline": [
+        "Mağaza, WhatsApp veya e-posta bağlantılarına tıkladığınızda ilgili hizmetin kendi çerez ve gizlilik politikaları geçerli olur. Bunlar üzerinde kontrolümüz yoktur."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "6. Tarayıcı ayarları"
+    },
+    {
+      "type": "paragraph",
+      "inline": [
+        "İsterseniz tarayıcı ayarlarınızdan çerezleri ve site verilerini silebilir veya engelleyebilirsiniz."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "7. Değişiklik ve iletişim"
+    },
+    {
+      "type": "paragraph",
+      "inline": [
+        "Sitede yeni bir araç kullanırsak bu politika güncellenir ve gerekirse önceden onayınız alınır. Sorularınız için: ",
+        {
+          "a": "info@aromenza.com",
+          "href": "mailto:info@aromenza.com"
+        },
+        " — Veri sorumlusu bilgileri için ",
+        {
+          "a": "Aydınlatma Metni",
+          "page": "kvkk"
+        },
+        "'ne bakınız."
+      ]
+    }
+  ]
+}

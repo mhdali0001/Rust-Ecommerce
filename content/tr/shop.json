@@ -1,0 +1,131 @@
+{
+  "meta": {
+    "title": "Mağaza · AROMENZA",
+    "description": "AROMENZA parfümleri, hediyeleri ve ev kokuları güncel fiyatlarıyla. Beğendiklerinizi seçin, siparişin tamamını tek bir WhatsApp mesajıyla gönderin."
+  },
+  "seo": {
+    "categoryTitle": "{category} · AROMENZA Mağaza",
+    "categoryDescription": "AROMENZA mağazasında {category}, güncel fiyatlarıyla: {products}. WhatsApp mesajıyla sipariş.",
+    "itemTitle": "{name} · AROMENZA",
+    "itemDescription": "{name} {price} AROMENZA mağazasında. {text}"
+  },
+  "header": {
+    "eyebrow": "Mağaza",
+    "heading": "Kapınıza gelen parfümler ve hediyeler",
+    "lead": "Beğendiklerinizi sepete ekleyin, siparişin tamamını tek bir WhatsApp mesajıyla gönderin. Göndermeden önce stok ve teslimatı sizinle teyit ederiz."
+  },
+  "closed": {
+    "heading": "Mağaza şu anda kapalı",
+    "text": "Yakında yeniden açılıyoruz. Sorularınız için bize WhatsApp'tan yazın."
+  },
+  "empty": {
+    "heading": "Yakında",
+    "text": "Yeni bir parfüm ve hediye seçkisi hazırlıyoruz."
+  },
+  "filters": {
+    "label": "Ürünleri filtrele",
+    "categories": "Kategoriler",
+    "all": "Tümü",
+    "search": "Parfüm veya hediye arayın",
+    "occasion": "Özel gün",
+    "allOccasions": "Tüm özel günler",
+    "sort": "Sıralama",
+    "sortDefault": "Önerilen",
+    "sortUp": "Fiyat: düşükten yükseğe",
+    "sortDown": "Fiyat: yüksekten düşüğe",
+    "none": "Aramanızla eşleşen ürün yok.",
+    "reset": "Tüm ürünleri göster",
+    "count": {
+      "other": "{n} ürün"
+    }
+  },
+  "occasions": {
+    "عيد ميلاد": "Doğum günü",
+    "عيد الأم": "Anneler Günü",
+    "تخرج": "Mezuniyet",
+    "زواج وخطوبة": "Düğün ve nişan",
+    "نجاح": "Başarı kutlaması"
+  },
+  "status": {
+    "popular": "En çok tercih edilen",
+    "ok": "Stokta",
+    "low": "Son ürünler",
+    "out": "Tükendi"
+  },
+  "item": {
+    "askPrice": "Fiyatı sorun",
+    "add": "Sepete ekle",
+    "order": "WhatsApp'tan sipariş ver",
+    "askStock": "Ne zaman geleceğini sorun",
+    "orderHint": "Ürün adını ve bağlantısını içeren hazır bir mesaj açılır.",
+    "share": "Paylaş",
+    "copied": "Ürün bağlantısı kopyalandı",
+    "brand": "Marka",
+    "occasions": "Şu günler için iyi bir hediye",
+    "photos": "Ürün fotoğrafları",
+    "photo": "Fotoğraf {n}",
+    "description": "Açıklama",
+    "terms": "Teslimat ve iade",
+    "days": "{min}–{max} gün içinde teslimat.",
+    "sameDay": "En geç {max} gün içinde teslimat.",
+    "fee": "Teslimat ücreti {fee}.",
+    "feeRange": "Teslimat ücreti bölgeye göre {min} ile {max} arasındadır.",
+    "feeFree": "Teslimat ücretsizdir.",
+    "returns": "Teslim aldıktan sonra {n} gün içinde, ürün ilk hâlindeyken iade ve değişim yapılır.",
+    "noReturns": "Teslim alınan ürün iade edilemez.",
+    "related": "Bunları da beğenebilirsiniz"
+  },
+  "cart": {
+    "open": "Sepet",
+    "title": "Siparişiniz",
+    "close": "Sepeti kapat",
+    "empty": "Sepetiniz boş.",
+    "more": "Adedi artır",
+    "less": "Adedi azalt",
+    "remove": "Kaldır",
+    "total": "Toplam",
+    "plusAsk": "Fiyatı sorulan ürünler ayrıca eklenir.",
+    "note": "Not (isteğe bağlı)",
+    "notePlaceholder": "Örneğin: hediye paketi veya adresiniz",
+    "send": "Siparişi WhatsApp'tan gönder",
+    "clear": "Sepeti boşalt",
+    "cleared": "Sepet boşaltıldı",
+    "added": "Sepete eklendi",
+    "kept": "Sepet, siz boşaltana kadar bu cihazda kalır."
+  },
+  "message": {
+    "order": "Merhaba AROMENZA, sipariş vermek istiyorum:",
+    "ask": "Merhaba AROMENZA, bu ürün stokta var mı?",
+    "askPrice": "fiyat sorulacak",
+    "total": "Toplam",
+    "plusAsk": "(+ fiyatı sorulacak ürünler)",
+    "note": "Not"
+  },
+  "reviews": {
+    "heading": "Müşteri yorumları",
+    "none": "Bu ürün için henüz yorum yok.",
+    "outOf": "5 üzerinden {n}",
+    "distribution": "Puan dağılımı",
+    "count": {
+      "other": "{n} yorum"
+    },
+    "form": "Bu ürünü değerlendirin",
+    "rating": "Puanınız",
+    "name": "Ad",
+    "comment": "Yorumunuz (isteğe bağlı)",
+    "submit": "Yorumu gönder",
+    "sending": "Gönderiliyor…",
+    "hint": "Yorumlar kontrol edildikten sonra yayımlanır. Ad ve metin yazdığınız gibi gösterilir.",
+    "done": "Teşekkür ederiz. Yorumunuz ulaştı, kontrol edildikten sonra yayımlanacak.",
+    "errors": {
+      "rating": "Önce yıldız sayısını seçin.",
+      "name": "En az iki harfli bir ad yazın.",
+      "links": "Yorumlarda bağlantı kullanılamaz.",
+      "too_fast": "Form çok hızlı gönderildi. Birkaç saniye bekleyip yeniden gönderin.",
+      "too_many": "Bu bağlantıdan bugün çok sayıda yorum gönderildi. Yarın yeniden deneyin.",
+      "already": "Bu ürün için bugün bu bağlantıdan zaten bir yorum geldi.",
+      "expired": "Sayfanın süresi doldu. Yenileyip yorumu tekrar gönderin.",
+      "general": "Yorum gönderilemedi. Bağlantınızı kontrol edip yeniden deneyin."
+    }
+  }
+}

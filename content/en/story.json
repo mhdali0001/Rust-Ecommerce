@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "title": "Our Story · AROMENZA",
+    "description": "The story, values and journey of AROMENZA, which started small ten years ago. A fragrance brand registered with TÜRKPATENT.",
+    "ogImage": "/og-oud.jpg"
+  },
+  "cover": {
+    "eyebrow": "Our Story",
+    "heading": "We started small ten years ago.",
+    "text": "AROMENZA offers quiet luxury: understated, elegant and meticulous."
+  },
+  "how": {
+    "title": "How did we start?",
+    "paragraphs": [
+      "AROMENZA's story began ten years ago with a small start.",
+      "Over the years, we grew step by step with our customers' trust. As technology advanced, we renewed ourselves too, and opened our stores on Trendyol, Hepsiburada, n11, Pazarama and Shopier; we also take orders on WhatsApp.",
+      "In 2026 we have passed 6,000 orders. We add a small gift to every order and describe our fragrances without exaggeration."
+    ]
+  },
+  "values": {
+    "title": "Our values",
+    "items": [
+      {
+        "title": "Understated",
+        "text": "We describe our fragrances plainly and without exaggeration."
+      },
+      {
+        "title": "Careful",
+        "text": "We add a small gift to every order."
+      },
+      {
+        "title": "Transparent",
+        "text": "We share our information openly. AROMENZA is a trademark registered with TÜRKPATENT."
+      }
+    ]
+  },
+  "journey": {
+    "title": "Our journey",
+    "items": [
+      {
+        "when": "10 years ago",
+        "text": "A small start."
+      },
+      {
+        "when": "Over the years",
+        "text": "We grew step by step with our customers' trust."
+      },
+      {
+        "when": "2025",
+        "text": "The AROMENZA trademark was registered with TÜRKPATENT."
+      },
+      {
+        "when": "Today",
+        "text": "6 sales channels and 6,000+ orders in 2026."
+      }
+    ]
+  },
+  "photos": [
+    {
+      "alt": "Bottle of İsfahan Oud perfume oil surrounded by pieces of oud wood"
+    },
+    {
+      "alt": "Bottle of Marakuja Oud perfume oil next to a passion fruit and a saffron flower"
+    },
+    {
+      "alt": "Packaged miswak on a wooden table"
+    }
+  ],
+  "trademark": {
+    "label": "Trademark registration",
+    "line": "TÜRKPATENT · Registration no. 2025 129918 · Classes: 03, 35"
+  },
+  "cta": {
+    "text": "Discover our fragrances in the catalogs.",
+    "button": "Browse the Catalogs"
+  }
+}

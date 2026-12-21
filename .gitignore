@@ -1,0 +1,10 @@
+/target
+/node_modules
+/public/build
+/storage/prerendered/*
+!/storage/prerendered/.gitkeep
+/storage/ssr
+/uploads/products/*
+!/uploads/products/.gitkeep
+.env
+*.log

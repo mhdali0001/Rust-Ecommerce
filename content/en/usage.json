@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "title": "Usage and Storage · AROMENZA",
+    "description": "Usage steps, storage tips and safety information for essence oils, reed diffusers and car fragrances."
+  },
+  "header": {
+    "eyebrow": "Usage",
+    "heading": "How to use your fragrances",
+    "text": "Brief usage, storage and safety information for essence oils, reed diffusers and car fragrances.",
+    "warning": "This information is general. The instructions and warnings on the product label always take priority."
+  },
+  "labels": {
+    "steps": "Usage steps",
+    "storage": "Storage",
+    "safety": "Safety",
+    "imageSoon": "image coming soon",
+    "tip": "Usage note"
+  },
+  "groups": [
+    {
+      "name": "Essence oils",
+      "steps": [
+        "Open the bottle and start with a small amount.",
+        "Apply lightly to your wrist or neck.",
+        "Close the cap tightly after use."
+      ],
+      "storage": "Store in a cool, dry place away from direct sunlight. Keep the cap closed.",
+      "safety": "Avoid contact with eyes. Do not apply to irritated skin. If your skin is sensitive, test on a small area first. Do not swallow. Keep out of reach of children.",
+      "tip": "To help the fragrance spread better, we recommend applying the essence to pulse points (inner wrist, behind the ears, neck).",
+      "photoAlt": "Bottle of İsfahan Oud perfume oil surrounded by pieces of oud wood"
+    },
+    {
+      "name": "Reed diffusers",
+      "steps": [
+        "Remove the bottle cap.",
+        "Place the bottle on a flat, stable surface.",
+        "Put the reeds in the bottle.",
+        "Flip the reeds over from time to time to refresh the scent."
+      ],
+      "storage": "Keep away from direct sunlight and heat sources.",
+      "safety": "The liquid can damage furniture and painted surfaces; take care not to spill it. Keep away from fire. Do not swallow, and avoid contact with eyes. Keep out of reach of children and pets.",
+      "tip": "Start by placing 3 sticks in the bottle. If the room needs a stronger scent, add sticks until you reach the intensity you want."
+    },
+    {
+      "name": "Car fragrances",
+      "steps": [
+        "Open the packaging.",
+        "Place the product where it will not block your view.",
+        "Follow the instructions on the product label for use."
+      ],
+      "storage": "Keep in its packaging in a cool place until use.",
+      "safety": "Install or reposition the product only while the vehicle is stationary. Read the warnings on the product label. Do not swallow. Keep out of reach of children.",
+      "tip": "After taking the product out of its packaging, open the cap, remove the stopper from the bottle, then close the cap again and hang the product.",
+      "photoAlt": "AROMENZA car fragrance"
+    },
+    {
+      "name": "Miswak",
+      "steps": [
+        "Remove about 1 cm of the bark at the tip of the miswak.",
+        "Chew the tip gently or soak it in water for a few minutes, until the fibres separate and it becomes like a brush.",
+        "Clean your teeth with gentle movements, from the gum toward the tip of the tooth.",
+        "Rinse the tip with water after each use.",
+        "When the fibres wear out, cut off the used part and peel a new tip (about every 1–2 days)."
+      ],
+      "storage": "Keep it in its vacuum-sealed packaging until you start using it. After opening, keep it with its cap or in a clean, dry box, away from heat and direct sunlight. If the tip has dried, soak it in water for a few minutes.",
+      "safety": "Miswak is for personal use only.",
+      "photoAlt": "Packaged miswak on a wooden table"
+    }
+  ],
+  "cta": {
+    "text": "Have a question? Message us on WhatsApp.",
+    "button": "Message Us on WhatsApp",
+    "faqLink": "Frequently Asked Questions"
+  }
+}

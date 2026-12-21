@@ -1,0 +1,141 @@
+{
+  "catalogs": [
+    {
+      "id": "oud-amber",
+      "nameKey": "oudAmber",
+      "color": "oud",
+      "status": "available",
+      "files": {
+        "tr": {
+          "pdf": "/catalogs/oud-amber/tr/catalog.pdf",
+          "pdfWeightKB": 1740,
+          "cover": "/catalogs/oud-amber/tr/cover.webp",
+          "pages": [
+            {
+              "mobile": "/catalogs/oud-amber/tr/page-1-640.webp",
+              "desktop": "/catalogs/oud-amber/tr/page-1-1280.webp"
+            },
+            {
+              "mobile": "/catalogs/oud-amber/tr/page-2-640.webp",
+              "desktop": "/catalogs/oud-amber/tr/page-2-1280.webp"
+            }
+          ]
+        },
+        "en": {
+          "pdf": "/catalogs/oud-amber/en/catalog.pdf",
+          "pdfWeightKB": 1766,
+          "cover": "/catalogs/oud-amber/en/cover.webp",
+          "pages": [
+            {
+              "mobile": "/catalogs/oud-amber/en/page-1-640.webp",
+              "desktop": "/catalogs/oud-amber/en/page-1-1280.webp"
+            },
+            {
+              "mobile": "/catalogs/oud-amber/en/page-2-640.webp",
+              "desktop": "/catalogs/oud-amber/en/page-2-1280.webp"
+            }
+          ]
+        },
+        "ar": {
+          "pdf": "/catalogs/oud-amber/ar/catalog.pdf",
+          "pdfWeightKB": 1636,
+          "cover": "/catalogs/oud-amber/ar/cover.webp",
+          "pages": [
+            {
+              "mobile": "/catalogs/oud-amber/ar/page-1-640.webp",
+              "desktop": "/catalogs/oud-amber/ar/page-1-1280.webp"
+            },
+            {
+              "mobile": "/catalogs/oud-amber/ar/page-2-640.webp",
+              "desktop": "/catalogs/oud-amber/ar/page-2-1280.webp"
+            }
+          ]
+        }
+      },
+      "photo": "card-oud",
+      "alcoholFree": true
+    },
+    {
+      "id": "misk-gul",
+      "nameKey": "miskGul",
+      "color": "misk",
+      "status": "available",
+      "files": {
+        "tr": {
+          "pdf": "/catalogs/misk-gul/tr/catalog.pdf",
+          "pdfWeightKB": 1752,
+          "cover": "/catalogs/misk-gul/tr/cover.webp",
+          "pages": [
+            {
+              "mobile": "/catalogs/misk-gul/tr/page-1-640.webp",
+              "desktop": "/catalogs/misk-gul/tr/page-1-1280.webp"
+            },
+            {
+              "mobile": "/catalogs/misk-gul/tr/page-2-640.webp",
+              "desktop": "/catalogs/misk-gul/tr/page-2-1280.webp"
+            }
+          ]
+        },
+        "en": {
+          "pdf": "/catalogs/misk-gul/en/catalog.pdf",
+          "pdfWeightKB": 1757,
+          "cover": "/catalogs/misk-gul/en/cover.webp",
+          "pages": [
+            {
+              "mobile": "/catalogs/misk-gul/en/page-1-640.webp",
+              "desktop": "/catalogs/misk-gul/en/page-1-1280.webp"
+            },
+            {
+              "mobile": "/catalogs/misk-gul/en/page-2-640.webp",
+              "desktop": "/catalogs/misk-gul/en/page-2-1280.webp"
+            }
+          ]
+        },
+        "ar": {
+          "pdf": "/catalogs/misk-gul/ar/catalog.pdf",
+          "pdfWeightKB": 1668,
+          "cover": "/catalogs/misk-gul/ar/cover.webp",
+          "pages": [
+            {
+              "mobile": "/catalogs/misk-gul/ar/page-1-640.webp",
+              "desktop": "/catalogs/misk-gul/ar/page-1-1280.webp"
+            },
+            {
+              "mobile": "/catalogs/misk-gul/ar/page-2-640.webp",
+              "desktop": "/catalogs/misk-gul/ar/page-2-1280.webp"
+            }
+          ]
+        }
+      },
+      "photo": "card-esans-misk",
+      "alcoholFree": true
+    },
+    {
+      "id": "ev-arac",
+      "nameKey": "evArac",
+      "color": "gul",
+      "status": "coming-soon",
+      "files": {
+        "tr": null,
+        "en": null,
+        "ar": null
+      },
+      "photo": "card-arac",
+      "alcoholFree": false,
+      "coverPhoto": "card-arac"
+    },
+    {
+      "id": "misvak",
+      "nameKey": "misvak",
+      "color": "amber",
+      "status": "coming-soon",
+      "files": {
+        "tr": null,
+        "en": null,
+        "ar": null
+      },
+      "photo": "card-misvak",
+      "alcoholFree": false
+    }
+  ]
+}

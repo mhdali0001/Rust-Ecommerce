@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "title": "Contact · AROMENZA",
+    "description": "Reach AROMENZA on WhatsApp or by email and request a wholesale appointment. Our official details and address are on this page."
+  },
+  "intro": {
+    "eyebrow": "Contact",
+    "heading": "How can we help you?",
+    "text": "For your questions, you can write to us on WhatsApp or by email. We usually reply to messages within an hour.",
+    "reply": "Usually within 1 hour"
+  },
+  "cards": {
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "instagram": "Instagram",
+    "instagramHandle": "@aromenza",
+    "address": "Address",
+    "sales": "Wholesale",
+    "hr": "Careers",
+    "city": "Istanbul, Türkiye"
+  },
+  "message": {
+    "title": "Write to us",
+    "fields": {
+      "name": "Full name",
+      "contact": "Email or phone",
+      "subject": "Subject",
+      "body": "Your message"
+    },
+    "subjects": [
+      "Question",
+      "Order",
+      "Collaboration",
+      "Other"
+    ],
+    "submit": "Send",
+    "sending": "Sending…",
+    "success": "Your message has reached us. Thank you; we usually reply within an hour."
+  },
+  "appointment": {
+    "title": "Wholesale appointment",
+    "text": "We receive wholesale buyers by appointment only.",
+    "fields": {
+      "name": "Full name",
+      "company": "Company or store name",
+      "city": "City",
+      "phone": "Phone",
+      "when": "Preferred date and time",
+      "catalogs": "Catalogs you are interested in",
+      "note": "Your note (optional)"
+    },
+    "submit": "Request an Appointment",
+    "whatsapp": "Appointment via WhatsApp",
+    "whatsappMessage": "Hello, I would like to book an appointment for a wholesale purchase.",
+    "success": "Your appointment request has reached us. We will contact you to confirm a suitable time."
+  },
+  "consent": {
+    "before": "I have read the ",
+    "linkText": "KVKK Privacy Notice (Aydınlatma Metni)",
+    "after": " and I agree."
+  },
+  "validation": {
+    "required": "Required field",
+    "general": "Your message could not be sent. Please try again or message us on WhatsApp.",
+    "name": "Please enter your full name.",
+    "contact": "Please enter a valid email address or phone number.",
+    "phone": "Please enter a valid phone number.",
+    "message": "Please enter your message.",
+    "consent": "To continue, please agree to the KVKK Privacy Notice.",
+    "spam": "Your submission could not be verified. Please refresh the page and try again.",
+    "appointment": "Please choose your preferred date and time.",
+    "disabled": "The form is not active yet. Please contact us on WhatsApp or at info@aromenza.com."
+  },
+  "official": {
+    "eyebrow": "Official Information",
+    "title": "A registered brand and trademark",
+    "text": "Transparency matters to us. We share our information openly.",
+    "labels": {
+      "title": "Trade name",
+      "tax": "Tax office / no.",
+      "address": "Address",
+      "kep": "KEP address",
+      "chamber": "Professional chamber",
+      "trademark": "Trademark registration"
+    },
+    "trademarkLine": "TÜRKPATENT · Registration no. 2025 129918 · Classes: 03, 35"
+  },
+  "promises": {
+    "eyebrow": "Why AROMENZA?",
+    "title": "Our promises to you",
+    "items": [
+      {
+        "title": "A gift with every order",
+        "text": "We add a small gift to every order."
+      },
+      {
+        "title": "Shipped within 1 business day",
+        "text": "Your order is handed to the carrier within one business day at most."
+      },
+      {
+        "title": "Exchange and return",
+        "text": "We exchange a damaged or wrong item, or accept its return."
+      },
+      {
+        "title": "Registered trademark",
+        "text": "AROMENZA is a trademark registered with TÜRKPATENT."
+      }
+    ]
+  },
+  "serviceAreas": {
+    "label": "Service areas",
+    "countries": {
+      "tr": "Türkiye",
+      "az": "Azerbaijan",
+      "ru": "Russia",
+      "sa": "Saudi Arabia",
+      "ae": "United Arab Emirates",
+      "qa": "Qatar",
+      "kw": "Kuwait",
+      "bh": "Bahrain",
+      "om": "Oman",
+      "jo": "Jordan"
+    }
+  }
+}

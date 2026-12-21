@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "title": "Frequently Asked Questions · AROMENZA",
+    "description": "Common questions and answers about products, orders and shipping, exchanges and returns, wholesale and appointments."
+  },
+  "header": {
+    "eyebrow": "FAQ",
+    "heading": "Frequently asked questions",
+    "lead": "If you cannot find the answer you are looking for, you can message us on WhatsApp.",
+    "groupsLabel": "Question groups"
+  },
+  "groups": [
+    {
+      "title": "Products",
+      "items": [
+        {
+          "q": "Which products do you offer?",
+          "a": "Oud, musk, rose and amber fragrances, reed diffusers, car fragrances and miswak. You can see all products in our catalogs."
+        },
+        {
+          "q": "Where can I find price and size information?",
+          "a": "Price and size information is on the product pages in our stores. You can also ask on WhatsApp if you wish."
+        },
+        {
+          "q": "How can I decide which fragrance to choose?",
+          "a": "You can browse our catalogs, and you can also message us on WhatsApp to help you decide."
+        },
+        {
+          "q": "Do your products contain alcohol?",
+          "a": "Our essence oils are alcohol-free. Our room fresheners, car fresheners and perfumes contain alcohol."
+        },
+        {
+          "q": "Is AROMENZA a registered trademark?",
+          "a": "Yes. AROMENZA is a trademark registered with TÜRKPATENT (Registration no. 2025 129918)."
+        }
+      ]
+    },
+    {
+      "title": "Orders and shipping",
+      "items": [
+        {
+          "q": "Where can I place an order?",
+          "a": "You can order from our stores on Trendyol, Hepsiburada, Amazon, n11, Pazarama and Shopier, or on WhatsApp."
+        },
+        {
+          "q": "When will my order be shipped?",
+          "a": "Your order is handed to the carrier within one business day at most."
+        },
+        {
+          "q": "Does a gift come with my order?",
+          "a": "Yes. We add a small gift to every order."
+        },
+        {
+          "q": "Is shipping charged?",
+          "a": "Shipping terms are on the product page of the platform where you place your order."
+        },
+        {
+          "q": "How can I track my order?",
+          "a": "You can track your order on the platform where you bought it."
+        }
+      ]
+    },
+    {
+      "title": "Exchanges and returns",
+      "items": [
+        {
+          "q": "My item arrived damaged or wrong. What should I do?",
+          "a": "We exchange a damaged or wrong item, or accept its return. To do so, contact us through the platform where you placed the order, or on WhatsApp."
+        },
+        {
+          "q": "Who pays for return shipping?",
+          "a": "We cover the return shipping cost."
+        },
+        {
+          "q": "Can I return a product I do not like?",
+          "a": "Yes. You can return an unopened product within 14 days of receiving it."
+        }
+      ]
+    },
+    {
+      "title": "Wholesale and appointments",
+      "items": [
+        {
+          "q": "Do you sell wholesale?",
+          "a": "Yes. Wholesale buyers can fill in the appointment form or message us on WhatsApp."
+        },
+        {
+          "q": "Can I visit you?",
+          "a": "We receive wholesale buyers by appointment only."
+        },
+        {
+          "q": "What is the minimum for a wholesale order?",
+          "a": "The minimum for wholesale orders is 30,000 TL."
+        },
+        {
+          "q": "When will I get a reply to my appointment request?",
+          "a": "We usually reply to requests within an hour."
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Have a question? Message us on WhatsApp.",
+    "whatsapp": "Message Us on WhatsApp",
+    "contact": "Contact"
+  }
+}

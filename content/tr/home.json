@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "title": "AROMENZA · Oud, misk, gül ve amber kokuları",
+    "description": "Tescilli marka AROMENZA'nın oud, misk, gül ve amber kokularını kataloglarda inceleyin, mağazalarımızdan güvenle satın alın."
+  },
+  "hero": {
+    "eyebrow": "Oud · Misk · Gül · Amber",
+    "title": "Oud, misk ve özenle seçilmiş kokular",
+    "text": "AROMENZA sakin bir lüks sunar: gösterişsiz, şık ve özenli. Size güvenle önerebileceğimiz kokuları, abartıya kaçmadan ve net bir dille anlatırız.",
+    "primary": "Katalogları İnceleyin",
+    "secondary": "Satın Al",
+    "imageAlt": "İsfahan Oud parfüm yağı şişesi, çevresinde oud ağacı parçaları"
+  },
+  "promises": {
+    "eyebrow": "Neden AROMENZA?",
+    "title": "Size verdiğimiz sözler",
+    "items": [
+      {
+        "title": "Her siparişte hediye",
+        "text": "Her siparişinize küçük bir hediye ekliyoruz."
+      },
+      {
+        "title": "1 iş gününde kargo",
+        "text": "Siparişiniz en geç bir iş gününde kargoya verilir."
+      },
+      {
+        "title": "Değişim ve iade",
+        "text": "Hasarlı veya yanlış gelen ürünü değiştiriyor ya da iadesini kabul ediyoruz."
+      },
+      {
+        "title": "Tescilli marka",
+        "text": "AROMENZA, TÜRKPATENT tescilli bir markadır."
+      }
+    ]
+  },
+  "families": {
+    "label": "Oud · Misk · Gül · Amber",
+    "open": "Kataloğu açın →",
+    "items": [
+      {
+        "name": "Oud"
+      },
+      {
+        "name": "Misk"
+      },
+      {
+        "name": "Gül"
+      },
+      {
+        "name": "Amber"
+      }
+    ]
+  },
+  "stats": {
+    "title": "Sayılarla",
+    "items": [
+      {
+        "label": "yıllık deneyim"
+      },
+      {
+        "label": "2026'da sipariş"
+      },
+      {
+        "label": "Trendyol satıcı puanı (95 değerlendirme)"
+      },
+      {
+        "label": "ürün puanı (351 değerlendirme)"
+      },
+      {
+        "label": "memnuniyet oranı"
+      },
+      {
+        "label": "satış kanalı"
+      }
+    ],
+    "note": "Rakamlar Aralık 2026 itibarıyladır."
+  },
+  "catalogs": {
+    "eyebrow": "Kataloglar",
+    "title": "Dört katalog, tek özen",
+    "open": "Kataloğu açın →",
+    "all": "Tüm kataloglar →",
+    "soon": "Yakında"
+  },
+  "story": {
+    "eyebrow": "Hikâyemiz",
+    "text": "On yıl önce küçük başladık. Müşterilerimizin güveniyle adım adım büyüdük ve bugün 6 satış kanalında sizinle buluşuyoruz.",
+    "button": "Hikâyemizi Okuyun"
+  },
+  "reviews": {
+    "eyebrow": "Müşterilerimiz Ne Diyor?",
+    "title": "Trendyol'dan gerçek yorumlar",
+    "items": [
+      {
+        "text": "Bir kaç oud kokusu haricinde neredeyse hepsini aldım . Ürünler kaliteli ve harika",
+        "source": "Trendyol müşterisi · Marakuja Oud"
+      },
+      {
+        "text": "vakumlu ayrı ayrı paketler halinde ve tazecik sulu şekilde olduğu için teşekkürler yanındaki hediye için de tesekkurler",
+        "source": "Trendyol müşterisi · Misvak"
+      },
+      {
+        "text": "Güvenerek alabilirsiniz kaliteli malzeme güvenilir satıcı ayrıca satıcıya hediyesi için teşekkür ederim",
+        "source": "Trendyol müşterisi · Misvak"
+      }
+    ]
+  },
+  "stores": {
+    "eyebrow": "Nereden Satın Alabilirsiniz?",
+    "title": "Mağazalarımız",
+    "text": "AROMENZA ürünlerini aşağıdaki mağazalarımızdan güvenle satın alabilirsiniz. Siparişleriniz için WhatsApp üzerinden de bize yazabilirsiniz.",
+    "go": "Mağazaya git →"
+  },
+  "whatsapp": {
+    "title": "Sorunuz mu var? WhatsApp'tan bize yazın.",
+    "button": "WhatsApp'tan Yazın"
+  },
+  "wholesale": {
+    "title": "Toptan alıcı mısınız?",
+    "text": "Toptan alıcıları yalnızca randevuyla ağırlıyoruz.",
+    "button": "Randevu İsteyin"
+  }
+}

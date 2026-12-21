@@ -1,0 +1,140 @@
+{
+  "brand": {
+    "name": "AROMENZA",
+    "themeColor": "#F3EEE6",
+    "logo": "/logo.png",
+    "defaultOgImage": "/og-image.jpg"
+  },
+  "languages": {
+    "tr": {
+      "name": "Türkçe",
+      "short": "TR",
+      "ogLocale": "tr_TR"
+    },
+    "en": {
+      "name": "English",
+      "short": "EN",
+      "ogLocale": "en_US"
+    },
+    "ar": {
+      "name": "العربية",
+      "short": "AR",
+      "ogLocale": "ar_AR"
+    }
+  },
+  "contact": {
+    "whatsapp": {
+      "number": "+90 554 011 71 33",
+      "url": "https://wa.me/905540117133"
+    },
+    "email": "info@aromenza.com",
+    "instagram": "https://www.instagram.com/aromenza/",
+    "tiktok": "https://www.tiktok.com/@aromenza",
+    "emails": {
+      "info": "info@aromenza.com",
+      "sales": "sales@aromenza.com",
+      "hr": "hr@aromenza.com"
+    }
+  },
+  "families": [
+    {
+      "id": "oud",
+      "color": "oud",
+      "catalog": "oud-amber"
+    },
+    {
+      "id": "misk",
+      "color": "misk",
+      "catalog": "misk-gul"
+    },
+    {
+      "id": "gul",
+      "color": "gul",
+      "catalog": "misk-gul"
+    },
+    {
+      "id": "amber",
+      "color": "amber",
+      "catalog": "oud-amber"
+    }
+  ],
+  "stats": [
+    {
+      "id": "years",
+      "count": 10,
+      "decimals": 0,
+      "suffix": "+"
+    },
+    {
+      "id": "orders",
+      "count": 6000,
+      "decimals": 0,
+      "suffix": "+"
+    },
+    {
+      "id": "trendyol",
+      "count": 4.7,
+      "decimals": 1,
+      "suffix": ""
+    },
+    {
+      "id": "products",
+      "count": 4.5,
+      "decimals": 1,
+      "suffix": ""
+    },
+    {
+      "id": "satisfaction",
+      "count": 90,
+      "decimals": 0,
+      "suffix": "%"
+    },
+    {
+      "id": "channels",
+      "count": 6,
+      "decimals": 0,
+      "suffix": ""
+    }
+  ],
+  "storyPhotos": [
+    "hero-isfahan-oud",
+    "card-oud",
+    "card-misvak"
+  ],
+  "faqGroups": [
+    "urunler",
+    "siparis-ve-kargo",
+    "degisim-ve-iade",
+    "toptan-ve-randevu"
+  ],
+  "official": {
+    "title": "ABDULLAH JAMOUS",
+    "taxOffice": "BAŞAKŞEHİR",
+    "kep": "abdullah.jamous@hs01.kep.tr",
+    "chamber": "İstanbul Esnaf ve Sanatkarlar Odaları Birliği / İSTESOB"
+  },
+  "promiseIcons": [
+    "gift",
+    "truck",
+    "exchange",
+    "shield"
+  ],
+  "serviceAreas": [
+    "tr",
+    "az",
+    "ru",
+    "sa",
+    "ae",
+    "qa",
+    "kw",
+    "bh",
+    "om",
+    "jo"
+  ],
+  "usagePhotos": [
+    "hero-isfahan-oud",
+    null,
+    "card-arac",
+    "card-misvak"
+  ]
+}

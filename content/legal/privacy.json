@@ -1,0 +1,68 @@
+{
+  "title": "Gizlilik Politikası",
+  "updatedLabel": "Son güncelleme",
+  "updated": "2 Aralık 2026",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "inline": [
+        "AROMENZA olarak ziyaretçilerimizin gizliliğine saygı duyuyoruz. Bu sayfa, sitemizde kişisel verilerinizin nasıl ele alındığını kısaca özetler; ayrıntılar aşağıdaki metinlerdedir."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "1. Hangi veriler, neden?"
+    },
+    {
+      "type": "paragraph",
+      "inline": [
+        "Sitenin güvenli çalışması için sunucu kayıtları, çerezsiz ve anonim ziyaret istatistikleri ve bize yazmanız halinde iletişim bilgileriniz işlenir. Ayrıntılı bilgi için",
+        {
+          "a": "Aydınlatma Metni",
+          "page": "kvkk"
+        },
+        "’ne bakınız."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "2. Çerezler ve izleme"
+    },
+    {
+      "type": "paragraph",
+      "inline": [
+        "Sitemiz çerez yerleştirmez; bu nedenle bir çerez tercihi sunulmaz. Ayrıntılar için",
+        {
+          "a": "Çerez Politikası",
+          "page": "cookies"
+        },
+        "’na bakınız."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "3. Verilerin paylaşımı"
+    },
+    {
+      "type": "paragraph",
+      "inline": [
+        "Verileriniz yasal yükümlülükler dışında satılmaz veya pazarlama amacıyla üçüncü kişilere verilmez. Barındırma ve istatistik hizmeti sağlayıcılarıyla yalnızca teknik zorunluluk kapsamında paylaşım yapılır."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "4. Haklarınız ve başvuru"
+    },
+    {
+      "type": "paragraph",
+      "inline": [
+        "KVKK m. 11 kapsamındaki haklarınızı kullanmak için ",
+        {
+          "a": "info@aromenza.com",
+          "href": "mailto:info@aromenza.com"
+        },
+        "adresine veya Aydınlatma Metni’ndeki KEP adresine yazabilirsiniz."
+      ]
+    }
+  ]
+}

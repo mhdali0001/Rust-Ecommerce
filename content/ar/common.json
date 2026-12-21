@@ -1,0 +1,80 @@
+{
+  "lang": {
+    "label": "اللغة"
+  },
+  "skip": "الانتقال إلى المحتوى",
+  "newTab": "(يفتح في تبويب جديد)",
+  "nav": {
+    "label": "القائمة الرئيسية",
+    "shop": "المتجر",
+    "catalogs": "الكتالوجات",
+    "story": "قصتنا",
+    "usage": "طريقة الاستخدام",
+    "faq": "الأسئلة الشائعة",
+    "contact": "تواصل معنا"
+  },
+  "header": {
+    "homeLink": "AROMENZA الصفحة الرئيسية",
+    "buy": "للشراء",
+    "menuOpen": "فتح القائمة",
+    "menuClose": "إغلاق القائمة",
+    "menuLabel": "قائمة الجوال"
+  },
+  "whatsapp": {
+    "floatLabel": "راسلونا على واتساب",
+    "button": "راسلونا على واتساب",
+    "message": "مرحباً، أودّ الاستفسار عن AROMENZA."
+  },
+  "footer": {
+    "label": "تذييل الموقع",
+    "catalogs": "الكتالوجات",
+    "stores": "متاجرنا",
+    "company": "AROMENZA",
+    "legalNav": "الروابط القانونية",
+    "language": "اللغة"
+  },
+  "catalogs": {
+    "oudAmber": "العود والعنبر",
+    "miskGul": "المسك والورد",
+    "evArac": "للمنزل والسيارة",
+    "misvak": "المسواك"
+  },
+  "pages": {
+    "home": "AROMENZA",
+    "shop": "المتجر",
+    "catalogs": "الكتالوجات",
+    "story": "قصتنا",
+    "usage": "طريقة الاستخدام",
+    "faq": "الأسئلة الشائعة",
+    "contact": "تواصل معنا",
+    "kvkk": "نص الإعلام (KVKK)",
+    "privacy": "سياسة الخصوصية",
+    "cookies": "سياسة ملفات الارتباط"
+  },
+  "legal": {
+    "turkishOnly": "هذا النص منشور بالتركية فقط.",
+    "meta": {
+      "kvkk": {
+        "title": "نص الإعلام (KVKK) · AROMENZA",
+        "description": "AROMENZA web sitesi için KVKK Madde 10 kapsamında aydınlatma metni."
+      },
+      "privacy": {
+        "title": "سياسة الخصوصية · AROMENZA",
+        "description": "AROMENZA web sitesinin gizlilik politikası: verilerin kullanımı, çerezler ve haklarınız."
+      },
+      "cookies": {
+        "title": "سياسة ملفات الارتباط · AROMENZA",
+        "description": "AROMENZA web sitesinin çerez politikası: reklam ölçümü çerezleri yalnızca açık rızanızla kullanılır."
+      }
+    }
+  },
+  "stores": {
+    "soon": "قريباً",
+    "whatsapp": "الطلب عبر واتساب",
+    "whatsappGo": "أرسلوا رسالة ←"
+  },
+  "badges": {
+    "alcoholFree": "خالٍ من الكحول"
+  },
+  "carPhotoAlt": "معطّر السيارة من AROMENZA"
+}

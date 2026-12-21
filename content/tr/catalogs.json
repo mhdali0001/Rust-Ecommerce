@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "Kataloglar · AROMENZA",
+    "description": "AROMENZA'nın dört kataloğunu sitede sayfa sayfa inceleyin veya PDF olarak indirin: Oud ve Amber, Misk ve Gül, Ev ve Araç, Misvak."
+  },
+  "header": {
+    "eyebrow": "Kataloglar",
+    "heading": "Koleksiyonumuzu sayfa sayfa inceleyin",
+    "text": "Ürünlerimizi dört katalogda topladık. Kataloğu sitede açabilir ya da PDF olarak indirebilirsiniz. Beğendiğiniz ürünü mağazalarımızdan veya WhatsApp üzerinden sipariş edebilirsiniz."
+  },
+  "items": {
+    "oudAmber": {
+      "family": "Oud · Amber",
+      "descriptor": "",
+      "text": "İsfahan, Kamboçya, Hindi ve Marakuja oud çeşitleri, Amber Nomad ve amber kokuları."
+    },
+    "miskGul": {
+      "family": "Misk · Gül",
+      "descriptor": "",
+      "text": "Çiçeksi, tatlı, meyveli ve oryantal misk çeşitleri."
+    },
+    "evArac": {
+      "family": "Ev · Araç",
+      "descriptor": "",
+      "text": "Çubuklu oda kokuları ve araç kokuları."
+    },
+    "misvak": {
+      "family": "Misvak",
+      "descriptor": "",
+      "text": "Geleneksel misvak. Ürün detaylarını mağazalarımızda görebilirsiniz."
+    }
+  },
+  "buttons": {
+    "view": "Kataloğu Görüntüleyin",
+    "download": "PDF İndirin",
+    "order": "WhatsApp'tan Sipariş Verin"
+  },
+  "coverAlt": "{name} kataloğunun kapağı",
+  "comingSoonTag": "Yakında",
+  "comingSoon": "Bu katalog yakında eklenecek.",
+  "fallbackNote": "",
+  "viewer": {
+    "prev": "Önceki sayfa",
+    "next": "Sonraki sayfa",
+    "close": "Kapat",
+    "page": "Sayfa {n} / {total}",
+    "zoomIn": "Yakınlaştır",
+    "zoomOut": "Uzaklaştır"
+  },
+  "stores": {
+    "title": "Mağazalarımız",
+    "go": "Mağazaya git →"
+  },
+  "wholesale": {
+    "title": "Toptan sipariş için randevu alın.",
+    "text": "Toptan alıcıları yalnızca randevuyla ağırlıyoruz.",
+    "button": "Randevu İsteyin"
+  }
+}

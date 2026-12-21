@@ -1,0 +1,80 @@
+{
+  "lang": {
+    "label": "Dil"
+  },
+  "skip": "İçeriğe geç",
+  "newTab": "(yeni sekmede açılır)",
+  "nav": {
+    "label": "Ana menü",
+    "shop": "Mağaza",
+    "catalogs": "Kataloglar",
+    "story": "Hikâyemiz",
+    "usage": "Kullanım",
+    "faq": "SSS",
+    "contact": "İletişim"
+  },
+  "header": {
+    "homeLink": "AROMENZA ana sayfa",
+    "buy": "Satın Al",
+    "menuOpen": "Menüyü aç",
+    "menuClose": "Menüyü kapat",
+    "menuLabel": "Mobil menü"
+  },
+  "whatsapp": {
+    "floatLabel": "WhatsApp ile yazın",
+    "button": "WhatsApp'tan Yazın",
+    "message": "Merhaba, AROMENZA hakkında bilgi almak istiyorum."
+  },
+  "footer": {
+    "label": "Site alt bilgisi",
+    "catalogs": "Kataloglar",
+    "stores": "Resmi mağazalar",
+    "company": "AROMENZA",
+    "legalNav": "Yasal bağlantılar",
+    "language": "Dil"
+  },
+  "catalogs": {
+    "oudAmber": "Oud ve Amber",
+    "miskGul": "Misk ve Gül",
+    "evArac": "Ev ve Araç",
+    "misvak": "Misvak"
+  },
+  "pages": {
+    "home": "AROMENZA",
+    "shop": "Mağaza",
+    "catalogs": "Kataloglar",
+    "story": "Hikâyemiz",
+    "usage": "Kullanım",
+    "faq": "Sıkça Sorulan Sorular",
+    "contact": "İletişim",
+    "kvkk": "KVKK Aydınlatma Metni",
+    "privacy": "Gizlilik Politikası",
+    "cookies": "Çerez Politikası"
+  },
+  "legal": {
+    "turkishOnly": "",
+    "meta": {
+      "kvkk": {
+        "title": "KVKK Aydınlatma Metni · AROMENZA",
+        "description": "AROMENZA web sitesi için KVKK Madde 10 kapsamında aydınlatma metni."
+      },
+      "privacy": {
+        "title": "Gizlilik Politikası · AROMENZA",
+        "description": "AROMENZA web sitesinin gizlilik politikası: verilerin kullanımı, çerezler ve haklarınız."
+      },
+      "cookies": {
+        "title": "Çerez Politikası · AROMENZA",
+        "description": "AROMENZA web sitesinin çerez politikası: reklam ölçümü çerezleri yalnızca açık rızanızla kullanılır."
+      }
+    }
+  },
+  "stores": {
+    "soon": "Yakında",
+    "whatsapp": "WhatsApp ile Sipariş",
+    "whatsappGo": "Mesaj gönderin →"
+  },
+  "badges": {
+    "alcoholFree": "Alkolsüz"
+  },
+  "carPhotoAlt": "AROMENZA araç kokusu"
+}
